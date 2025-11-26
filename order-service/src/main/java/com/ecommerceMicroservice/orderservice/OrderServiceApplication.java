@@ -1,4 +1,4 @@
-package com.orderservice.orderService;
+package com.ecommerceMicroservice.orderservice;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
@@ -11,3 +11,4 @@ public class OrderServiceApplication {
 	}
 
 }
+

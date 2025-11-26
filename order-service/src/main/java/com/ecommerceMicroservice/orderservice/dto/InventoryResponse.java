@@ -1,4 +1,4 @@
-package com.InventoryService.dto;
+package com.ecommerceMicroservice.orderservice.dto;
 
 import lombok.AllArgsConstructor;
 import lombok.Builder;
